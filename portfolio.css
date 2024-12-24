@@ -555,7 +555,7 @@
 }
 
 /* 1110px */
-@media(width >=  75em )  {
+@media(width >=  1200px )  {
 
   :root {
     --heading-md: 2.5rem;
@@ -596,6 +596,12 @@
     margin-block-end: 5em;
     grid-template-rows: repeat(2, auto);
     grid-template-columns: repeat(6, auto);
+  }
+
+  .grid-main .hero-text {
+    grid-column: 2 / -2;
+    /* justify-self: start; */
+
   }
 
   .hero-text h1 {
