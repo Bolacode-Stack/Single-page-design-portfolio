@@ -56,8 +56,8 @@
                         <h3 class="duo move">Motion Graphics</h3>
                     </div>
                 </div>
-            </section>        
-
+            </section>
+            
             <!-- Details section -->
             <section class="grid-main details">                                   
                 <div class="details-text grid">
@@ -76,40 +76,25 @@
                         
                         <!-- Image, Slide & Icons-->
                         <h3 class="image-heading">My Work</h3>
-                        <section class="grid-main slide">
-                            
-                            <div class="images">
-                            <!-- (1) -->
-                                <picture class="">
-                                    <source media="(width >= 48em)" srcset="assets/image-slide-2.jpg" width="540" height="360">
-                                 
-                                 <img src="assets/image-slide-2.jpg" alt="" class="image first-pic" width="270" height="180" class="image">
-                                </picture>
-
-                                <!-- (2) -->
-                                <picture class="">
-                                    <source media="(width >= 48em)" srcset="assets/image-slide-3.jpg" width="540" height="360">
-
-                                    <img src="assets/image-slide-3.jpg" alt="" width="270" height="180" class="image">
-                                </picture>
-
-                                <!-- (3) -->
-                                <picture class="">
-                                    <source media="(width >= 48em)" srcset="assets/image-slide-4.jpg" width="540" height="360">
-
-                                    <img src="assets/image-slide-4.jpg" alt="" width="270" height="180" class="image">
-
-                                </picture>
+                        <section class="grid-main">
+                        
+                                <div class="slides">
+                                    <div class="slide-container">
+                                        <img src="assets/image-slide-1.jpg" alt="" class="slide1 active visible" id="slide">
+                                        <img src="assets/image-slide-2.jpg" alt="" class="slide2" id="slide">
+                                    <img src="assets/image-slide-3.jpg" alt="" class="slide3">
+                                    <img src="assets/image-slide-4.jpg" alt="" class="slide4">
+                                    <img src="assets/image-slide-5.jpg" alt="" class="slide5">
+                                </div>
                             </div>
                             </section>
-                            
-                            <div class="icons">
-                                <img src="assets/icon-arrow-left.svg" alt="" class="icon-one">
-
+                        <div class="button-container">
+                                <!-- (1) -->
+                                 <img src="assets/icon-arrow-left.svg" alt="" class="buttons" onclick="previous()">                            
                                 <!-- (2) -->
-                                <img src="assets/icon-arrow-right.svg" alt="" class="icon-two">
+                                <img src="assets/icon-arrow-right.svg" alt="" class="buttons" onclick="next()">
                             </div>
-                            
+    
                             <!--  Contact-->
                             <section class="grid-main">
                                 <div class="black-box">
@@ -122,6 +107,8 @@
                                     </div>
                                 </div>
                             </section>
+
+                            <!-- <img src="assets/image-amy.webp" alt="" id="slider1"> -->
                         
                         <!-- Footer -->
                         <footer class="footer">
@@ -132,6 +119,6 @@
                                     <button class="button">free consultation</button>
                                     <div>
                                 </footer>
-
+                                <script src="portfolio.js"></script>
                 </body>
                 </html>-

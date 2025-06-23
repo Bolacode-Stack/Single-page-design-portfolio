@@ -45,7 +45,6 @@
   }
 
   body {
-    overflow-x: hidden;
     padding-block: 1rem;
     background: var(--light-cream);
     font-family: 'Plus Jakarta Sans';
@@ -121,7 +120,6 @@
   }
 
   /* Hero */
-
   .hero {
     font-size: 2.25em;
     grid-column: 2 / 5;
@@ -130,7 +128,7 @@
 
   .hero-text {
     display: grid;
-    row-gap: -27px;
+    /* row-gap: -27px; */
     line-height: auto;
     grid-column: 2 / -1;
     align-items: center;
@@ -309,41 +307,58 @@
   font-size: clamp(1.5rem, 1.2727272727272727rem + 0.9696969696969697vw, 2rem);
 }
 
-.images {
-  display: flex;
-  right: 235px;
+.position {
+  margin-left: 20px;
   position: relative;
-  column-gap: 15px;
 }
 
-.image {
+.slides {
+  padding: 20px;
+  border-radius: 5px;
+  grid-column: 2 / -2;
+  background-color: white;
+}
+
+.slide-container {
+  width: 270px;
+  margin: auto;
+  position: relative;
+  border: 1px solid var(--black);
+}
+
+img {
+  padding: 20px;
+  width: 270px;
+  display: none;
+  height: 180px;
   border-radius: 10px;
 }
 
-.icons {
+.active {
+  display: block;
+}
+
+.button-container {
+  display: flex;
   cursor: pointer;
-  text-align: center;
+  align-items: center;
   border-radius: 50%;
-  margin-block-end: 120px;
+  justify-content: center;
   margin-block-start: 32px;
 }
 
-.icon-one, .icon-two {
+.buttons {
   width: 80px;
-  height: 80px;
   margin: 10px;
+  height: 80px;
+  display: block;
   padding: 30px;
   border-radius: 50%;
   transition: 0.3s ease-in-out;
   background-color: var(--black);
-  /* transition-property: background-color; */
 }
 
-.icon-one:hover { 
-  background-color: var(--galactic-blue);
-}
-
-.icon-two:hover {
+.buttons:hover { 
   background-color: var(--galactic-blue);
 }
 
@@ -354,6 +369,7 @@
   grid-column: 2 / -2;
   align-items: center;
   border-radius: 10px;
+  margin-block-start: 95px;
   background-color: var(--black);
   grid-template-rows: repeat(3, auto);
   grid-template-columns: repeat(3, auto);
@@ -737,5 +753,11 @@
   align-self: start ;
   position: relative;
   grid-column: 8 / 11;
+}
+
+/* Slides */
+.picture {
+  left: 140px;
+  position: relative;
 }
 }
