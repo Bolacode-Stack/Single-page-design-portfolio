@@ -4,56 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" description="Landing Page">
     <title>Single Page Design Portfolio</title>
-    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="/Code/portfolio.css">
 </head>
 <body>
-    <header>
     <nav class="grid-main nav">
-            <a href="#" class="logo">
-                <img src="assets/logo.svg" alt="" width="48px" height="48px" class="logo-image">
-            </a>
-            
+                <img src="assets/logo.svg" alt="" class="logo">
             <button class="button">free consultation</button>
             </nav>
-        </header>
 
         <!-- Hero -->
         <section class="grid-main">
-                <div class="hero-text">
+            <div class="hero-text">
                     <h1 class="heading">Design solutions made easy</h1>
                     <p> With over ten years of experience in various design disciplines, I'm your one-stop shop for your design needs. </p>
                 </div>
                     
                     <!-- Hero Boxes-->
                     <div class="colourful-boxes">
-                        <div class="box purple-text">
-                         <img src="assets/pattern-graphic-design.svg" alt="" class="svg first-svg">
+                        <!-- (1) -->
+                        <div class="box">
                          <h3 class="graphic">Graphic Design</h3>
                         </div>
                         
-                        <div class="box">
-                            <img src="assets/pattern-ui-ux.svg" alt="" class="duos">
-                            <h3 class="twins">UI/UX</h3>
-                            
+                        <!-- (2) -->
+                        <div class="box duo">
+                            <h3 class="duo-text">UI/UX</h3>    
                         </div>
-                        <div class="box">
-                            <img src="assets/pattern-apps.svg" alt="" class="duos">
-                            <h3 class="twins">Apps</h3>
+
+                        <!-- (3) -->
+                        <div class="box duo">
+                            <h3 class="duo-text">Apps</h3>
                         </div>
                         
                         <div class="box illustrations">
-                            <img src="assets/pattern-illustrations.svg" alt="svg" class="svg svg-one">
-                            <h3 class="illus">Illustrations</h3>
-                            
+                            <h3 class="text">Illustrations</h3>
                         </div>
                         
-                        <div class="boxed photo">
-                        <img src="assets/pattern-photography.svg" alt="svg" class="svg svg-two">
-                        <h3 class="duo">Photography</h3>
+                        <div class="photo">
+                        <h3 class="box-text text">Photography</h3>
                     </div>
-                    <div class="boxed motion">
-                        <img src="assets/pattern-motion-graphics.svg" alt="svg" class="svg svg-three">
-                        <h3 class="duo move">Motion Graphics</h3>
+
+                    <div class="motion">
+                        <h3 class="box-text text">Motion Graphics</h3>
                     </div>
                 </div>
             </section>
@@ -61,14 +53,14 @@
             <!-- Details section -->
             <section class="grid-main details">                                   
                 <div class="details-text grid">
-                        <img src="assets/image-amy.webp" alt="" class="amy" width="300" height="300">
+                        <img src="/assets/image-amy.webp" alt="" class="" width="" height="">
                         <div class="sub-details">
-                            <h1>
+                            <h1 class="amy-heading">
                                 I’m Amy, and I’d love to work on your next project
                             </h1>
-                            <p> I love working with others to create beautiful design solutions. I’ve designed everything from brand illustrations to complete mobile apps. I’m also handy with a camera!</p>
+                            <p> I love working with others to create beautiful design solutions. I’ve designed everything from brand illustrations to complete mobile apps. ’m also handy with a camera!</p>
                             <div class="hero-button">
-                                <button class="button red">Free consultation</button>
+                                <button class="button red-button">Free consultation</button>
                             </div>
                             </div>
                         </div>
@@ -80,19 +72,19 @@
                         
                                 <div class="slides">
                                     <div class="slide-container">
-                                        <img src="assets/image-slide-1.jpg" alt="" class="slide1 active visible" id="slide">
-                                        <img src="assets/image-slide-2.jpg" alt="" class="slide2" id="slide">
-                                    <img src="assets/image-slide-3.jpg" alt="" class="slide3">
-                                    <img src="assets/image-slide-4.jpg" alt="" class="slide4">
-                                    <img src="assets/image-slide-5.jpg" alt="" class="slide5">
+                                        <img src="/assets/image-slide-1.jpg" alt="" class="slide1 active visible" id="slide">
+                                        <img src="/assets/image-slide-2.jpg" alt="" class="slide2" id="slide">
+                                    <img src="/assets/image-slide-3.jpg" alt="" class="slide3">
+                                    <img src="/assets/image-slide-4.jpg" alt="" class="slide4">
+                                    <img src="/assets/image-slide-5.jpg" alt="" class="slide5">
                                 </div>
                             </div>
                             </section>
                         <div class="button-container">
                                 <!-- (1) -->
-                                 <img src="assets/icon-arrow-left.svg" alt="" class="buttons" onclick="previous()">                            
+                                 <img src="/assets/icon-arrow-left.svg" alt="" class="buttons" onclick="previous()">                            
                                 <!-- (2) -->
-                                <img src="assets/icon-arrow-right.svg" alt="" class="buttons" onclick="next()">
+                                <img src="/assets/icon-arrow-right.svg" alt="" class="buttons" onclick="next()">
                             </div>
     
                             <!--  Contact-->
@@ -112,13 +104,11 @@
                         
                         <!-- Footer -->
                         <footer class="footer">
-                            <div class="grid-main nav">
-                                    <a href="#" class="logo">
-                                        <img src="assets/logo.svg" alt="" width="48px" height="48px" class="logo-image">
-                                    </a>
+                            <div class="grid-main base">
+                                        <img src="assets/logo.svg" alt="" width="" height="" class="footer-logo">
                                     <button class="button">free consultation</button>
                                     <div>
                                 </footer>
-                                <script src="portfolio.js"></script>
+                                <script src="/Code/portfolio.js"></script>
                 </body>
                 </html>-
