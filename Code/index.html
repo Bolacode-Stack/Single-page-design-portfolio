@@ -9,7 +9,7 @@
 </head>
 <body>
     <nav class="grid-main nav">
-                <img src="/assets/logo.svg" alt="" class="logo">
+                <img src="/assets/logo.svg" alt="" class="logo others">
             <button class="button">free consultation</button>
         </nav>
 
@@ -41,11 +41,11 @@
                             <h3 class="text">Illustrations</h3>
                         </div>
                         
-                        <div class="photo">
+                        <div class="box photo">
                         <h3 class="box-text text">Photography</h3>
                     </div>
 
-                    <div class="motion">
+                    <div class="box motion">
                         <h3 class="box-text text">Motion Graphics</h3>
                     </div>
                 </div>
@@ -55,7 +55,7 @@
             <section class="grid-main details">                                   
                 <div class="details-text grid">
                     <img src="/assets/image-amy.webp" alt="" class="amy">
-                    
+
                     <div class="sub-details">
                         <h1 class="details-heading">
                                 I’m Amy, and I’d love to work on your next project
@@ -71,22 +71,21 @@
 
                 <h3 class="image-heading">My Work</h3>
                         <section class="grid-main">
-                        
-                                <div class="slides">
+                                <!-- <div class="slides"> -->
                                     <div class="slide-container">
-                                        <img src="/assets/image-slide-1.jpg" alt="" class="slide1 active visible" id="slide">
+                                        <img src="/assets/image-slide-1.jpg" alt="" class="slide1 " id="slide">
                                         <img src="/assets/image-slide-2.jpg" alt="" class="slide2" id="slide">
-                                        <img src="/assets/image-slide-3.jpg" alt="" class="slide3">
-                                    <img src="/assets/image-slide-4.jpg" alt="" class="slide4">
-                                    <img src="/assets/image-slide-5.jpg" alt="" class="slide5">
+                                        <img src="/assets/image-slide-3.jpg" alt="" class="slide3" id="slide">
+                                    <img src="/assets/image-slide-4.jpg" alt="" class="slide4" id="slide">
+                                    <img src="/assets/image-slide-5.jpg" alt="" class="slide5" id="slide">
                                 </div>
-                            </div>
+                            <!-- </div> -->
                             </section>
                         <div class="button-container">
                                 <!-- (1) -->
-                                 <img src="/assets/icon-arrow-left.svg" alt="" class="buttons" onclick="previous()">                            
+                                 <img src="/assets/icon-arrow-left.svg" alt="" class="buttons prev">                            
                                 <!-- (2) -->
-                                <img src="/assets/icon-arrow-right.svg" alt="" class="buttons" onclick="next()">
+                                <img src="/assets/icon-arrow-right.svg" alt="" class="buttons next">
                             </div>
     
                             <!--  Contact-->
@@ -96,8 +95,8 @@
                                     <p class="black-para"> I’d love to have a chat to see how I can help you. The best first step is for us to discuss your project during a free consultation. Then we can move forward from there. </p>
                                     
                                     <!-- Need to nest the button in a div to prevent it from spanning all the way across -->
-                                    <div class="red-button">
-                                        <button class="click">Free consultation</button>
+                                    <div class="button-div">
+                                        <button class="button box-button">Free consultation</button>
                                     </div>
                                 </div>
                             </section>
@@ -105,8 +104,8 @@
                         <!-- Footer -->
                         <footer class="footer">
                             <div class="grid-main base">
-                                        <img src="/assets/logo.svg" alt="" width="" height="" class="logo">
-                                    <button class="button">free consultation</button>
+                                        <img src="/assets/logo.svg" alt="" width="" height="" class="footer-logo">
+                                    <button class="button footer-button">free consultation</button>
                                     <div>
                                 </footer>
                                 <script src="/Code/portfolio.js"></script>

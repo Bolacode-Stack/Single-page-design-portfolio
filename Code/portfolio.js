@@ -1,30 +1,44 @@
- let images = document.querySelectorAll('.image-container > img');
- let buttons = document.querySelector('.button-container > img ');
+const slides = document.querySelectorAll(".slide-container img");
+const buttons = document.querySelectorAll(".button-container > img ");
+const nextButton = document.querySelector(".next");
+const prevButton = document.querySelector(".prev");
+const slideContainer = document.querySelector(".slide-container")
 
- for (let button of Array.from(buttons))  {
-    console.log(button.innerHTML)
- }
- 
- let output;
- let sliders = [];
- let totalSlide = 5;
- let currentSlide = 0;
+let output;
+let totalSlides = 5;
+let currentSlide = 0;
 
- function next()  {
-     let slide = document.querySelector('.slide' + (currentSlide + 1));
-     slide.classList.remove("active");
+function next() {
+  let slide = document.querySelector(".slide" + (currentSlide + 1));
+  slide.classList.remove("active");
 
-    output = currentSlide = (totalSlide + currentSlide + 1) % totalSlide;
-     let nextSlide = document.querySelector('.slide' + (currentSlide + 1))
-     nextSlide.classList.add("active");
-     console.log('Slide', output);
-  }
- 
-  function previous()  {
-    let prev = document.querySelector('.slide' + (currentSlide + 1))
-    prev.classList.remove("active");
+  currentSlide = (totalSlides + currentSlide + 1) % totalSlides;
+  let nextSlide = document.querySelector(".slide" + (currentSlide + 1));
+  nextSlide.classList.add("active");
+  console.log('Sliding')
+}
 
-    currentSlide = (totalSlide + currentSlide - 1) % totalSlide;
-    let previousSlide = document.querySelector('.slide' + (currentSlide + 1));
-    previousSlide.classList.add('active');
-  };
+nextButton.addEventListener("click", () => {
+  next();
+});
+
+function previous() {
+  let prev = document.querySelector(".slide" + (currentSlide + 1));
+  prev.classList.remove("active");
+
+  currentSlide = (totalSlides + currentSlide - 1) % totalSlides;
+  let previousSlide = document.querySelector(".slide" + (currentSlide + 1));
+  // previousSlide.classList.add("active");
+}
+
+// prevButton.addEventListener("click", () => {
+//   previous();
+// });
+
+function moveContainer()  {
+  slideContainer.classList.add("active");
+}
+
+// nextButton.addEventListener("click", ()  =>  {
+//   moveContainer();
+// })
