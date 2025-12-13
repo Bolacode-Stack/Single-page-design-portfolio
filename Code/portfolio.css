@@ -694,10 +694,15 @@ p {
   }
 
   .photo {
-    height: 46%;
+    height: 45%;
     grid-row: 1 / -1;
     align-self: flex-start;
     grid-column: 10 / 14;
+
+    & h4 {
+      top: 60px;
+      position: relative;
+    }
   }
 
   .motion {
