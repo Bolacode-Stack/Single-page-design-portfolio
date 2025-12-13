@@ -63,11 +63,19 @@ body {
   font-family: "Plus Jakarta Sans";
 }
 
-h1,
-h2,
+h1 {
+  font-size: clamp(
+    2.25rem, 1.69rem + 2.4242424242424243vw,
+    3.5rem
+  );
+}
+
 h3 {
-  color: var(--black);
-  font-size: clamp(1.5rem, 1.2727272727272727rem + 0.9696969696969697vw, 2rem);
+  font-size: clamp(
+    1.625rem,
+    1.2272727272727273rem + 1.6969696969696968vw,
+    2.5rem
+  );
 }
 
 p {
@@ -91,6 +99,10 @@ p {
 
 .nav {
   margin-block-end: var(--space-md);
+}
+
+.nav > * {
+  grid-row: 1;
 }
 
 .logo {
@@ -148,8 +160,8 @@ button {
 /*Colourful boxes  */
 .colourful-boxes {
   display: grid;
+  overflow: hidden;
   grid-column: 2 / -2;
-  overflow-x: hidden;
   align-items: center;
   width: var(--percent);
   gap: var(--space-sm);
@@ -208,7 +220,7 @@ button {
   margin-left: var(--space-sm);
 }
 
-.box .first-svg {
+.first-svg {
   left: 11rem;
   position: relative;
 }
@@ -224,10 +236,18 @@ button {
 }
 
 .motion {
-  padding: 62.2px;
+  grid-row: 5;
   grid-column: 1 / -1;
+  padding: 65px 20px;
   background-repeat: no-repeat;
+  background-image: url(/assets/pattern-motion-graphics.svg);
   background-position: 190px 25px;
+  background-color: var(--dark-purple);
+
+  & .box-text {
+    left: 7px;
+    position: relative;
+  }
 }
 
 .text {
@@ -242,11 +262,6 @@ button {
   background-color: var(--cyan);
   background-position: 155px 25px;
   background-image: url(/assets/pattern-photography.svg);
-}
-
-.motion {
-  background-image: url(/assets/pattern-motion-graphics.svg);
-  background-color: var(--dark-purple);
 }
 
 /* Details */
@@ -474,10 +489,6 @@ p {
     row-gap: var(--space-sm);
     margin-block-end: calc(var(--reg) * 4);
 
-    & h1 {
-      font-size: calc(var(--block) + 0.25rem);
-    }
-
     & p {
       margin: auto;
       line-height: 1.75;
@@ -526,13 +537,17 @@ p {
   }
 
   .photo {
+    align-self: end;
     grid-column: 1 / 6;
     grid-row: var(--two);
   }
 
   .motion {
     grid-row: 2;
+    /* height: 80%; */
+    align-self: end;
     grid-column: 6 / -1;
+    align-content: center;
   }
 
   /* Tablet Details */
@@ -621,11 +636,10 @@ p {
 @media (width >= 1200px) {
   .nav {
     padding-block-start: calc(var(--reg) - 0.375rem);
-  }
-
-  .nav > .button {
-    grid-column: 11 / 14;
-    padding: 13px 50px;
+    
+    & .button {
+      grid-column: 11 / 14;
+    }
   }
 
   .grid-main {
@@ -643,10 +657,6 @@ p {
     grid-template-columns: repeat(6, auto);
     margin-top: calc(var(--block) + 0.625rem);
     grid-template-rows: repeat(var(--two), auto);
-
-    & h1 {
-      font-size: calc(var(--block) + var(--reg));
-    }
 
     & p {
       max-width: 54ch;
@@ -684,15 +694,15 @@ p {
   }
 
   .photo {
+    height: 46%;
     grid-row: 1 / -1;
-    align-self: start;
+    align-self: flex-start;
     grid-column: 10 / 14;
   }
 
   .motion {
     grid-row: 1;
     align-self: end;
-    padding: 45px;
     grid-column: 10 / -1;
 
     & h3 {
@@ -772,7 +782,7 @@ p {
     grid-column: 10 / -2;
 
     & .box-button {
-      padding: var(--reg) 27px;
+      padding: 1rem 28px;
     }
   }
 
