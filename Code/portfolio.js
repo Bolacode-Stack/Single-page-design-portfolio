@@ -4,9 +4,10 @@ function runSlider() {
 
   slideButton.forEach((button)  =>  {
     button.addEventListener("click", ()  =>  {
-      let unit = 250;
+      let unit = 360;
       let direction = button.id === "prev-slide" ? -1 : 1;
       let scrollAmount = unit * direction;
+      console.log(scrollAmount)
 
       slideList.scrollBy({
         left: scrollAmount,
@@ -17,4 +18,3 @@ function runSlider() {
 }
 
 window.addEventListener("load", runSlider);
-
