@@ -7,7 +7,6 @@ function runSlider() {
       let unit = 360;
       let direction = button.id === "prev-slide" ? -1 : 1;
       let scrollAmount = unit * direction;
-      console.log(scrollAmount)
 
       slideList.scrollBy({
         left: scrollAmount,
